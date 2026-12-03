@@ -1,0 +1,4 @@
+1001|10|Leche entera 1L 10% de descuento
+1301|15|Detergente 1kg 15% de descuento
+1401|20|Papas fritas 20% de descuento
+1801|12|Helado de vainilla 12% de descuento

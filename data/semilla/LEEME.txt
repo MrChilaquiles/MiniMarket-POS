@@ -1,0 +1,3 @@
+Datos semilla de MiniMarket POS.
+"make datos" copia estos archivos a data/, borra ventas.dat y genera productos.dat
+(binario de longitud fija) con herramientas/GenerarDatos.cpp.

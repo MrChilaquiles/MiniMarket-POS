@@ -1,0 +1,5 @@
+1|Roberto Salas|Lacteos del Bajio|3312345678
+2|Patricia Vega|Bebidas de Occidente|3323456789
+3|Hector Medina|Abarrotera Jalisco|3334567890
+4|Claudia Rios|Limpieza Total|3345678901
+5|Jorge Navarro|Congelados del Pacifico|3356789012

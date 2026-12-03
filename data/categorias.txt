@@ -1,0 +1,9 @@
+1|Lacteos
+2|Bebidas
+3|Abarrotes
+4|Limpieza
+5|Botanas y dulces
+6|Higiene personal
+7|Panaderia y tortilleria
+8|Frutas y verduras
+9|Congelados

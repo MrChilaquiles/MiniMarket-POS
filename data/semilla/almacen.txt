@@ -1,0 +1,36 @@
+V|0|Entrada
+V|1|Pasillo 1 Abarrotes
+V|2|Pasillo 2 Bebidas
+V|3|Pasillo 3 Limpieza
+V|4|Pasillo 4 Botanas
+V|5|Pasillo 5 Higiene
+V|6|Refrigeradores
+V|7|Congeladores
+V|8|Panaderia
+V|9|Frutas y verduras
+V|10|Anden de carga
+V|11|Bodega A
+V|12|Bodega B
+V|13|Cuarto frio
+A|0|1|4
+A|0|8|5
+A|0|9|3
+A|1|2|3
+A|1|9|4
+A|2|3|3
+A|2|6|5
+A|3|4|3
+A|3|11|6
+A|4|5|3
+A|4|12|4
+A|5|7|4
+A|5|12|5
+A|6|7|3
+A|6|8|6
+A|6|13|4
+A|7|13|3
+A|8|9|4
+A|10|11|3
+A|10|12|2
+A|10|13|5
+A|11|12|4
