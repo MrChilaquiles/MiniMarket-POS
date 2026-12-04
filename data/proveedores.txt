@@ -1,0 +1,4 @@
+1|Lacteos del Bajio|3330001111|Leche, yogurt, queso
+2|Panificadora Jalisco|3330002222|Pan de caja, bolillo
+3|Bebidas de Occidente|3330003333|Agua, refresco, jugo
+4|Abarrotera La Central|3330004444|Arroz, frijol, aceite, azucar

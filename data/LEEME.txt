@@ -1,0 +1,1 @@
+Aqui se guardan los archivos del programa (productos.dat, ventas.dat, clientes.txt, ubicaciones.txt, ...).

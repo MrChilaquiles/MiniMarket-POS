@@ -1,0 +1,21 @@
+V|0|Entrada
+V|1|Pasillo 1
+V|2|Pasillo 2
+V|3|Pasillo 3
+V|4|Pasillo 4
+V|5|Refrigeradores
+V|6|Bodega A
+V|7|Bodega B
+V|8|Anden de carga
+A|0|1|4
+A|0|5|6
+A|1|2|3
+A|1|5|5
+A|2|3|3
+A|2|7|9
+A|3|4|3
+A|3|6|6
+A|4|6|4
+A|5|7|7
+A|6|7|3
+A|7|8|5
